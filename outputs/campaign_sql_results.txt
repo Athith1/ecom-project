@@ -1,0 +1,30 @@
+
+=== top_channels_by_roi ===
+channel_used  campaigns  avg_roi  avg_conv_pct  total_acq_cost
+   Instagram        146     5.37          8.23       1842951.0
+    Facebook        188     5.13          7.77       2337976.0
+     Website        199     4.97          8.04       2455239.0
+  Google Ads        177     4.97          7.82       2128147.0
+     YouTube        181     4.93          8.13       2154783.0
+       Email        173     4.93          7.82       2118736.0
+
+=== company_performance ===
+       company  campaigns  avg_roi  ctr_pct  avg_engagement
+          Puma        216     5.13     9.67            5.46
+The north face        216     5.10     9.91            5.63
+          Nike        217     5.04    10.22            5.72
+           HRX        201     5.03     9.01            5.33
+    Wildcraft         214     4.89     9.68            5.38
+
+=== top_segment_location ===
+customer_segment location  avg_roi  avg_conv_pct
+          Techie  Kolkata     5.56          7.85
+   Fitness freak   Indore     5.52          7.20
+         Stylist    Delhi     5.40          8.95
+        Nomadics  Kolkata     5.29          8.16
+        Nomadics  Chennai     5.26          7.67
+         Stylist  Kolkata     5.24          8.02
+         Stylist  Chennai     5.22          7.54
+   Fitness freak   Mumbai     5.14          9.21
+   Fitness freak  Chennai     5.12          8.60
+   Fitness freak    Delhi     5.11          8.19
