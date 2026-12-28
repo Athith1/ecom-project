@@ -12,3 +12,9 @@ Python-only end-to-end analytics pipeline for order KPIs, RFM customer segmentat
 ```bash
 python3 src/pipeline.py
 python3 src/hypothesis_test.py
+
+## Amazon Ad Campaign SQL Analytics
+
+- **Source:** `data/Amazon_campaign.xlsx` loaded into SQLite (`outputs/amazon_analytics.db`, table `ad_campaigns`) via `src/load_campaign_sql.py`.
+- **Queries:** Executed via `src/campaign_sql_queries.py`, with full results saved to `outputs/campaign_sql_results.txt`.
+- **Highlights:** Tracked channel ROI, company performance, and customer segment/location breakdowns documented in `outputs/summary_report.md`.
